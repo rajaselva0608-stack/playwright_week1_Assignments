@@ -12,21 +12,23 @@ if(Input % 2 === 0)
 else
 {
     console.log("The Entered number is Odd",typeOf(number))
-}
+    }
 }
 console.log(OddorEven(30)); */
 
-function isOddOrEven() 
+function isOddOrEven(number) 
 {
-    let inputNumber = number;
+    let inputNumber = "";
     if (inputNumber % 2 === 0)
     {
-        return "Even";
+        result = "Even";
     }
     else
     {
-        return "Odd";
+        result = "Odd";
     }
+    return result;
 }
-console.log(isOddOrEven(number));
-console.log(isOddOrEven(number));
+let inputNumber = 11;    
+console.log(isOddOrEven(inputNumber));
+
